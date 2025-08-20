@@ -1,0 +1,38 @@
+{
+  "name": "hybrid-ai-fraud-detection-system",
+  "version": "1.0.0",
+  "description": "Hybrid AI-Based Intrusion Detection and Fraud Prevention System with Blockchain Integration",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install",
+    "dev": "concurrently \"ganache-cli\" \"cd frontend && npm run dev\"",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "test": "truffle test",
+    "frontend": "cd frontend && npm run dev",
+    "ganache": "ganache-cli"
+  },
+  "keywords": [
+    "blockchain",
+    "ai",
+    "fraud-detection",
+    "intrusion-detection",
+    "ethereum",
+    "truffle",
+    "react"
+  ],
+  "author": "AI Fraud Detection Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "chai": "^5.2.1",
+    "concurrently": "^8.2.2",
+    "ganache-cli": "^6.12.2",
+    "truffle": "^5.11.5",
+    "truffle-assertions": "^0.9.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "web3": "^4.2.2"
+  }
+}
